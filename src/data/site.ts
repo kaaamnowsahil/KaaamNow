@@ -35,7 +35,7 @@ export const CONTACT = {
 export const SOCIAL = {
   instagram: 'https://www.instagram.com/kaaamnow',
   linkedin: 'https://www.linkedin.com/company/kaaamnow',
-  x: 'https://x.com/home',
+  x: 'https://x.com/kaaamnow',
   facebook: 'TODO',
   youtube: 'TODO',
 } as const

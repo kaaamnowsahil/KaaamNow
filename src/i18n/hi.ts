@@ -10,7 +10,6 @@ export const hi: SiteCopy = {
     preview: 'झलक',
     team: 'टीम',
     careers: 'करियर',
-    blog: 'ब्लॉग',
     start: 'शुरू करें',
     language: 'भाषा',
     theme: 'थीम',

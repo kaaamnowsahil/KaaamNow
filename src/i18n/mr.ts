@@ -10,7 +10,6 @@ export const mr: SiteCopy = {
     preview: 'पूर्वावलोकन',
     team: 'संघ',
     careers: 'करिअर',
-    blog: 'ब्लॉग',
     start: 'सुरुवात करा',
     language: 'भाषा',
     theme: 'रंगशैली',

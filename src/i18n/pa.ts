@@ -10,7 +10,6 @@ export const pa: SiteCopy = {
     preview: 'ਝਲਕ',
     team: 'ਟੀਮ',
     careers: 'ਕਰੀਅਰ',
-    blog: 'ਬਲੌਗ',
     start: 'ਸ਼ੁਰੂ ਕਰੋ',
     language: 'ਭਾਸ਼ਾ',
     theme: 'ਰੂਪ',

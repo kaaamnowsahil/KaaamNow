@@ -16,7 +16,6 @@ export type SiteCopy = {
     preview: string
     team: string
     careers: string
-    blog: string
     start: string
     language: string
     theme: string

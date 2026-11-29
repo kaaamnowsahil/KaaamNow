@@ -10,7 +10,6 @@ export const ur: SiteCopy = {
     preview: 'جھلک',
     team: 'ٹیم',
     careers: 'کیریئر',
-    blog: 'بلاگ',
     start: 'شروع کریں',
     language: 'زبان',
     theme: 'روپ',

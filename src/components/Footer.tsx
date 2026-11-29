@@ -1,7 +1,6 @@
 import {
   ArrowUp,
   Briefcase,
-  Newspaper,
   Building2,
   CalendarDays,
   CalendarRange,
@@ -148,7 +147,6 @@ export function Footer() {
       items: [
         { key: 'team', label: footer.companyLinks[0], href: '/#team', icon: Users },
         { key: 'careers', label: copy.nav.careers, href: '/#careers', icon: Briefcase },
-        { key: 'blog', label: copy.nav.blog, href: '/#blog', icon: Newspaper },
         { key: 'privacy', label: footer.companyLinks[1], href: '/privacy', icon: Shield },
         { key: 'terms', label: footer.companyLinks[2], href: '/terms', icon: FileText },
         { key: 'deletion', label: footer.companyLinks[3], href: '/account-deletion', icon: Trash2 },
@@ -302,7 +300,7 @@ export function Footer() {
                 <li>
                   <a className={styles.socialLink} href={SOCIAL.x} target="_blank" rel="noopener noreferrer">
                     <span className={styles.linkIcon}><XIcon /></span>
-                    X
+                    @kaaamnow
                   </a>
                 </li>
               </ul>

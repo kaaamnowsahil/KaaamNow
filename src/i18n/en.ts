@@ -10,7 +10,6 @@ export const en: SiteCopy = {
     preview: 'Preview',
     team: 'Team',
     careers: 'Careers',
-    blog: 'Blog',
     start: 'Get Started',
     language: 'Language',
     theme: 'Theme',

@@ -10,7 +10,6 @@ export const or: SiteCopy = {
     preview: 'ଝଲକ',
     team: 'ଦଳ',
     careers: 'କ୍ୟାରିୟର',
-    blog: 'ବ୍ଲଗ',
     start: 'ଆରମ୍ଭ କରନ୍ତୁ',
     language: 'ଭାଷା',
     theme: 'ରୂପ',
