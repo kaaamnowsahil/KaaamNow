@@ -29,6 +29,11 @@ function organization(): Json {
     '@id': `${SITE_URL}/#organization`,
     name: SITE_NAME,
     legalName: COMPANY.legalName,
+    identifier: {
+      '@type': 'PropertyValue',
+      propertyID: 'LLPIN',
+      value: COMPANY.llpin,
+    },
     url: `${SITE_URL}/`,
     logo: `${SITE_URL}/apple-touch-icon.png`,
     image: `${SITE_URL}/og-image.png`,

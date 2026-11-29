@@ -8,7 +8,7 @@ export type TermsSection = {
 export const COMMON_RULES: TermsSection[] = [
   {
     title: 'About KaaamNow',
-    body: 'KaaamNow (kaaamnow.in and the KaaamNow apps) is an online platform owned and operated by KAAAMNOW TECHNOLOGY LLP, a limited liability partnership registered in India ("KaaamNow", "we", "us"). It connects people, shops, offices and households who need work done ("Business") with people who want to do that work ("Worker"). KaaamNow is an intermediary. It is not the employer of any Worker, does not supervise or perform the work and does not guarantee its quality. The agreement for the work is between the Business and the Worker. KaaamNow provides matching, booking, payment handling, the fee rules in these terms, and support.\n\nBy creating an account or using KaaamNow you agree to these terms. If you do not agree, do not use KaaamNow.\n',
+    body: 'KaaamNow (kaaamnow.in and the KaaamNow apps) is an online platform owned and operated by KAAAMNOW TECHNOLOGY LLP (LLPIN ADE-5354), a limited liability partnership registered in India ("KaaamNow", "we", "us"). It connects people, shops, offices and households who need work done ("Business") with people who want to do that work ("Worker"). KaaamNow is an intermediary. It is not the employer of any Worker, does not supervise or perform the work and does not guarantee its quality. The agreement for the work is between the Business and the Worker. KaaamNow provides matching, booking, payment handling, the fee rules in these terms, and support.\n\nBy creating an account or using KaaamNow you agree to these terms. If you do not agree, do not use KaaamNow.\n',
   },
   {
     title: 'Who can use KaaamNow',
@@ -52,7 +52,7 @@ export const COMMON_RULES: TermsSection[] = [
   },
   {
     title: 'Contact and grievances',
-    body: `Questions or complaints: write to ${LEGAL_EMAIL} or ${SUPPORT_EMAIL}, or use Contact support in the app. KAAAMNOW TECHNOLOGY LLP, 148, 1st Main, 1st Cross, Malleshpallya, 1st floor, Bengaluru, Karnataka 560075, India. We acknowledge complaints within 24 hours and aim to resolve them within 15 days.`,
+    body: `Questions or complaints: write to ${LEGAL_EMAIL} or ${SUPPORT_EMAIL}, or use Contact support in the app. KAAAMNOW TECHNOLOGY LLP (LLPIN ADE-5354), 148, 1st Main, 1st Cross, Malleshpallya, 1st floor, Bengaluru, Karnataka 560075, India. We acknowledge complaints within 24 hours and aim to resolve them within 15 days.`,
   },
 ]
 

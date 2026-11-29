@@ -31,7 +31,7 @@ const PAGES: Record<string, Omit<PageMeta, 'canonical'>> = {
   '/privacy': {
     title: 'Privacy Policy — KaaamNow',
     description:
-      'How KAAAMNOW TECHNOLOGY LLP collects, uses, and deletes personal information on kaaamnow.in and the KaaamNow apps.',
+      'How KAAAMNOW TECHNOLOGY LLP (LLPIN ADE-5354) collects, uses, and deletes personal information on kaaamnow.in and the KaaamNow apps.',
     path: '/privacy',
     robots: INDEX,
   },

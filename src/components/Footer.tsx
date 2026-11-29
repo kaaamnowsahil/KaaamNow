@@ -34,7 +34,7 @@ import { APP_LINKS } from '../data/appLinks'
 import { CATEGORIES, CITIES, SOCIAL, cityHirePath, cityJobsPath } from '../data/site'
 import { useWorkCategories } from '../data/useWorkCategories'
 import { workCategoryIcon } from '../data/workCategoryIcons'
-import { COMPANY_ADDRESS, COMPANY_MAPS_URL } from '../data/company'
+import { COMPANY_ADDRESS, COMPANY_LLPIN, COMPANY_MAPS_URL } from '../data/company'
 import { CONTACT_EMAILS } from '../data/contacts'
 import { useLocale } from '../i18n/locale'
 import { Logo } from './Logo'
@@ -319,7 +319,7 @@ export function Footer() {
       </div>
 
       <div className={`container ${styles.bottom}`}>
-        <p>© {year} KAAAMNOW TECHNOLOGY LLP. {footer.rights}</p>
+        <p>© {year} KAAAMNOW TECHNOLOGY LLP (LLPIN {COMPANY_LLPIN}). {footer.rights}</p>
         <a href="#top" className={styles.backToTop}>
           <span className={styles.linkIcon} aria-hidden="true">
             <ArrowUp size={13} strokeWidth={1.75} />

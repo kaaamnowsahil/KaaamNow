@@ -42,6 +42,7 @@ export const SOCIAL = {
 
 export const COMPANY = {
   legalName: 'KAAAMNOW TECHNOLOGY LLP',
+  llpin: 'ADE-5354',
   streetAddress: '148, 1st Main, 1st Cross, Malleshpallya, 1st floor',
   locality: 'Bengaluru',
   region: 'Karnataka',

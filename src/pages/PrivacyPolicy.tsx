@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { PageHeader } from '../components/PageHeader'
-import { COMPANY_ADDRESS, COMPANY_MAPS_URL } from '../data/company'
+import { COMPANY_ADDRESS, COMPANY_LLPIN, COMPANY_MAPS_URL } from '../data/company'
 import { LEGAL_EMAIL, SUPPORT_EMAIL } from '../data/contacts'
 import styles from './PrivacyPolicy.module.css'
 
@@ -18,7 +18,8 @@ const SECTIONS: { title: string; body: ReactNode }[] = [
     body: (
       <>
         <p>
-          KaaamNow (kaaamnow.in and the KaaamNow apps) is operated by KAAAMNOW TECHNOLOGY LLP,{' '}
+          KaaamNow (kaaamnow.in and the KaaamNow apps) is operated by KAAAMNOW TECHNOLOGY LLP (LLPIN{' '}
+          {COMPANY_LLPIN}),{' '}
           <CompanyAddressLink /> (“KaaamNow”, “we”, “us”).
         </p>
         <p>
@@ -201,7 +202,7 @@ const SECTIONS: { title: string; body: ReactNode }[] = [
           Contact support in the app.
         </p>
         <p>
-          KAAAMNOW TECHNOLOGY LLP, <CompanyAddressLink />. Phone:{' '}
+          KAAAMNOW TECHNOLOGY LLP (LLPIN {COMPANY_LLPIN}), <CompanyAddressLink />. Phone:{' '}
           <a href="tel:+918618796332">+91 86187 96332</a>. We acknowledge complaints within 24
           hours and aim to resolve them within 15 days.
         </p>
