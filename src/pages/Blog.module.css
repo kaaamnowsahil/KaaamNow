@@ -2,10 +2,19 @@
   padding-block: clamp(2.5rem, 5vw, 4rem);
 }
 
-.post {
-  max-width: 720px;
-  margin-inline: auto;
-  padding: clamp(20px, 3vw, 28px);
+.column {
+  display: grid;
+  gap: 14px;
+  max-width: 760px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-xl);
   background: var(--color-card);
@@ -13,21 +22,29 @@
 
 .gif {
   display: block;
-  width: min(100%, 480px);
+  width: min(100%, 420px);
   height: auto;
   border-radius: var(--radius-lg);
   border: 1px solid var(--color-border);
 }
 
 .meta {
-  margin-top: 16px;
   color: var(--color-text);
+  font-size: var(--text-lg);
   font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
 .text {
-  margin-top: 8px;
+  margin-top: 6px;
   color: var(--color-text);
-  line-height: 1.6;
-  white-space: pre-wrap;
+  line-height: 1.55;
 }
+
+.tags {
+  margin-top: 10px;
+  color: var(--color-primary-soft);
+  font-size: var(--text-sm);
+  font-weight: 650;
+}
+
