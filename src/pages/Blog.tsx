@@ -54,7 +54,7 @@ export function Blog() {
   if (!post) return null
 
   return (
-    <section id="blog" className="section" aria-label="Blog">
+    <section id="blog" className={`section ${styles.section}`} aria-label="Blog">
       <div className={`container ${styles.post}`}>
         <img className={styles.gif} src={`/blog/${post.gif}`} alt="" />
         <p className={styles.meta}>

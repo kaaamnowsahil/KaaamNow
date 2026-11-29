@@ -151,7 +151,7 @@ function subBlocks(minCodeSize, data) {
 
 function gif(width, height, frames) {
   const palette = [
-    [11, 16, 32],
+    [23, 31, 53],
     [246, 244, 251],
     [167, 139, 250],
     [139, 92, 246],
