@@ -10,6 +10,7 @@ export const te: SiteCopy = {
     preview: 'మునుజూపు',
     team: 'బృందం',
     careers: 'ఉద్యోగాలు',
+    blog: 'బ్లాగ్',
     start: 'ప్రారంభించండి',
     language: 'భాష',
     theme: 'రూపం',

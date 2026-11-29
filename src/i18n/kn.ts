@@ -10,6 +10,7 @@ export const kn: SiteCopy = {
     preview: 'ಮುನ್ನೋಟ',
     team: 'ತಂಡ',
     careers: 'ವೃತ್ತಿ',
+    blog: 'ಬ್ಲಾಗ್',
     start: 'ಪ್ರಾರಂಭಿಸಿ',
     language: 'ಭಾಷೆ',
     theme: 'ರೂಪ',

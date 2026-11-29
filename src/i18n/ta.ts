@@ -10,6 +10,7 @@ export const ta: SiteCopy = {
     preview: 'முன்னோட்டம்',
     team: 'குழு',
     careers: 'வேலைவாய்ப்பு',
+    blog: 'வலைப்பதிவு',
     start: 'தொடங்குங்கள்',
     language: 'மொழி',
     theme: 'தீம்',

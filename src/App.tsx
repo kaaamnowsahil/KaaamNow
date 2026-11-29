@@ -21,6 +21,7 @@ import { LocaleProvider, useLocale } from './i18n/locale'
 import { localizedPage } from './i18n/localize'
 import { pageForPath } from './data/site'
 import { AccountDeletionPortal } from './pages/AccountDeletionPortal'
+import { Blog } from './pages/Blog'
 import { PrivacyPolicy } from './pages/PrivacyPolicy'
 import { TeamPage } from './pages/TeamPage'
 import { TermsPage } from './pages/TermsPage'
@@ -104,6 +105,7 @@ function AppContent({ path: pathProp }: { path?: string }) {
           <ProductPreview />
           <Team />
           <Careers />
+          <Blog />
           <FinalCta />
         </main>
         <Footer />

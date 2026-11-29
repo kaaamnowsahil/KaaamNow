@@ -10,6 +10,7 @@ export const ml: SiteCopy = {
     preview: 'മുൻകാഴ്ച',
     team: 'സംഘം',
     careers: 'കരിയർ',
+    blog: 'ബ്ലോഗ്',
     start: 'തുടങ്ങുക',
     language: 'ഭാഷ',
     theme: 'രൂപം',

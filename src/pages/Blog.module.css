@@ -1,0 +1,23 @@
+.post {
+  max-width: 720px;
+}
+
+.gif {
+  display: block;
+  width: min(100%, 280px);
+  height: auto;
+  border-radius: var(--radius-lg);
+}
+
+.meta {
+  margin-top: 16px;
+  color: var(--color-text);
+  font-weight: 700;
+}
+
+.text {
+  margin-top: 8px;
+  color: var(--color-text);
+  line-height: 1.6;
+  white-space: pre-wrap;
+}

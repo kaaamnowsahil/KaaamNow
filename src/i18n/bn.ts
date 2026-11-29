@@ -10,6 +10,7 @@ export const bn: SiteCopy = {
     preview: 'প্রাকদর্শন',
     team: 'দল',
     careers: 'ক্যারিয়ার',
+    blog: 'ব্লগ',
     start: 'শুরু করুন',
     language: 'ভাষা',
     theme: 'রূপ',

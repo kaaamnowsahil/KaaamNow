@@ -10,6 +10,7 @@ export const gu: SiteCopy = {
     preview: 'પૂર્વાવલોકન',
     team: 'સંઘ',
     careers: 'કારકિર્દી',
+    blog: 'બ્લોગ',
     start: 'શરૂ કરો',
     language: 'ભાષા',
     theme: 'દેખાવ',

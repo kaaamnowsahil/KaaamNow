@@ -38,7 +38,7 @@ export function Navbar() {
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') setMenuOpen(false)
     }
-    const desktop = window.matchMedia('(min-width: 1080px)')
+    const desktop = window.matchMedia('(min-width: 1280px)')
     const onBreakpoint = (event: MediaQueryListEvent) => {
       if (event.matches) setMenuOpen(false)
     }
