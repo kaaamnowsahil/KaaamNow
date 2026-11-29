@@ -1,45 +1,8 @@
 {
   "date": "2026-11-29",
-  "posts": [
-    {
-      "job": "Electrician",
-      "city": "Surat",
-      "text": "A repair visit is one job. The pay is on the listing, so the visit starts with a clear number.",
-      "gif": "today-1.png",
-      "tags": [
-        "#KaaamNow",
-        "#IndiaReady4Olympics"
-      ]
-    },
-    {
-      "job": "Cleaning",
-      "city": "Indore",
-      "text": "A few hours of cleaning, for one place. The worker sees the area and the pay first.",
-      "gif": "today-2.png",
-      "tags": [
-        "#KaaamNow",
-        "#IndiaReady4Olympics"
-      ]
-    },
-    {
-      "job": "Cook",
-      "city": "Kochi",
-      "text": "One service in the kitchen, not a permanent seat. The pay is written before anyone accepts.",
-      "gif": "today-3.png",
-      "tags": [
-        "#KaaamNow",
-        "#IndiaReady4Olympics"
-      ]
-    },
-    {
-      "job": "Painter",
-      "city": "Nagpur",
-      "text": "Painting moves day by day. Each day is its own shift, with its own pay.",
-      "gif": "today-4.png",
-      "tags": [
-        "#KaaamNow",
-        "#IndiaReady4Olympics"
-      ]
-    }
+  "text": "One shift. One price. Nothing added after someone accepts.",
+  "image": "today.png",
+  "tags": [
+    "#KaaamNow"
   ]
 }

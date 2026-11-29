@@ -1,9 +1,9 @@
 /**
- * Writes four posts for the current date in India.
- * The site shows them only on that date, then the next day replaces the file.
+ * Writes one banner and two lines for the current date in India.
+ * The site shows that file only on the same date.
  * Run from the marketing repo: node scripts/daily-post.mjs
  */
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { mkdirSync, rmSync, writeFileSync } from 'node:fs'
 import { deflateSync } from 'node:zlib'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -11,24 +11,11 @@ import { fileURLToPath } from 'node:url'
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const OUT = join(ROOT, 'public', 'blog')
 
-/** A current India trend that can sit next to a work post. Political tags stay off. */
-const INDIA_TREND = '#IndiaReady4Olympics'
-
 const POSTS = [
-  { job: 'Kitchen helper', city: 'Bengaluru', text: 'A neighbourhood cafe does not need a full-time hire for one busy dinner. Post the shift, show the pay, and a worker nearby can take it.' },
-  { job: 'Warehouse helper', city: 'Mumbai', text: 'Today’s packing can be its own shift. The worker sees the hours and the pay before they say yes.' },
-  { job: 'Shop helper', city: 'Delhi', text: 'A counter gets crowded for a few hours, not a whole career. Cover that stretch, then close the booking when it ends.' },
-  { job: 'Waiter', city: 'Hyderabad', text: 'Lunch service is a shift. Write the time and the pay on the card so nobody has to guess.' },
-  { job: 'Delivery', city: 'Pune', text: 'One delivery run, one price, written before anyone accepts. Not an open-ended errand.' },
-  { job: 'Security guard', city: 'Chennai', text: 'A gate needs cover for the hours you choose. The pay is on that shift, not a monthly promise.' },
-  { job: 'House help', city: 'Kolkata', text: 'A few hours of cleaning can be booked like any other shift. The amount is visible first.' },
-  { job: 'Loading', city: 'Ahmedabad', text: 'Loading a truck has a start and an end. Put the place, the time, and the pay on the job.' },
-  { job: 'Event staff', city: 'Jaipur', text: 'A big evening needs extra hands on the floor. Post that one night, with the pay shown up front.', tags: ['#IndiaReady4Olympics'] },
-  { job: 'Driver', city: 'Lucknow', text: 'A driving shift should say where, when, and what it pays before a worker accepts.' },
-  { job: 'Electrician', city: 'Surat', text: 'A repair visit is one job. The pay is on the listing, so the visit starts with a clear number.' },
-  { job: 'Cleaning', city: 'Indore', text: 'A few hours of cleaning, for one place. The worker sees the area and the pay first.' },
-  { job: 'Cook', city: 'Kochi', text: 'One service in the kitchen, not a permanent seat. The pay is written before anyone accepts.' },
-  { job: 'Painter', city: 'Nagpur', text: 'Painting moves day by day. Each day is its own shift, with its own pay.' },
+  { a: 'ONE SHIFT', b: 'PAY FIRST', text: 'A busy hour does not need a full-time hire. Put the time and the pay on the card.' },
+  { a: 'HIRE TODAY', b: 'NOT FOREVER', text: 'Need hands for one stretch. The worker sees the hours and the pay before they say yes.' },
+  { a: 'ONE NUMBER', b: 'NO SURPRISE', text: 'One shift. One price. Nothing added after someone accepts.' },
+  { a: 'SHIFT ENDS', b: 'IT CLOSES', text: 'When the work is done, that booking closes. No leftover promise.' },
 ]
 
 const FONT = {
@@ -70,10 +57,24 @@ function indiaDate(now = new Date()) {
   }).format(now)
 }
 
-function postsFor(date) {
+function postFor(date) {
   const [year, month, day] = date.split('-').map(Number)
-  const start = Math.floor(Date.UTC(year, month - 1, day) / 86_400_000) % POSTS.length
-  return [0, 1, 2, 3].map((offset) => POSTS[(start + offset) % POSTS.length])
+  const index = Math.floor(Date.UTC(year, month - 1, day) / 86_400_000) % POSTS.length
+  return POSTS[index]
+}
+
+function banner(width, height, top, bottom) {
+  const pixels = new Uint8Array(width * height)
+  for (let y = 0; y < 72; y += 1) pixels.fill(3, y * width, (y + 1) * width)
+  for (let y = height - 72; y < height; y += 1) pixels.fill(3, y * width, (y + 1) * width)
+  const place = (text, scale, y, color) => {
+    const x = Math.round((width - textWidth(label(text), scale)) / 2)
+    drawText(pixels, width, label(text), x, y, scale, color)
+  }
+  place('KAAAMNOW', 4, 280, 2)
+  place(top, 9, 400, 1)
+  place(bottom, 9, 540, 1)
+  return pixels
 }
 
 function label(value) {
@@ -105,18 +106,6 @@ function drawText(pixels, width, text, x, y, scale, color) {
     }
     cursor += 6 * scale
   }
-}
-
-function frame(width, height, job, city, pulse) {
-  const pixels = new Uint8Array(width * height)
-  for (let y = 0; y < 8; y += 1) pixels.fill(pulse ? 2 : 3, y * width, (y + 1) * width)
-  const jobLabel = label(job)
-  const cityLabel = label(city)
-  const jobScale = textWidth(jobLabel, 5) < width - 48 ? 5 : 4
-  drawText(pixels, width, 'KAAAMNOW', 28, 32, 3, 1)
-  drawText(pixels, width, jobLabel, 28, 78, jobScale, 1)
-  drawText(pixels, width, cityLabel, 28, 78 + jobScale * 8 + 18, 3, pulse ? 2 : 3)
-  return pixels
 }
 
 function crc32(data) {
@@ -169,15 +158,16 @@ function png(width, height, pixels) {
 }
 
 const date = indiaDate()
+const post = postFor(date)
+const width = 1080
+const height = 1080
 mkdirSync(OUT, { recursive: true })
-const posts = postsFor(date).map((post, index) => {
-  const file = `today-${index + 1}.png`
-  const width = 640
-  const height = 220
-  writeFileSync(join(OUT, file), png(width, height, frame(width, height, post.job, post.city, true)))
-  const tags = [...new Set([...(post.tags ?? []), '#KaaamNow', INDIA_TREND])]
-  return { job: post.job, city: post.city, text: post.text, gif: file, tags }
-})
-
-writeFileSync(join(OUT, 'today.json'), `${JSON.stringify({ date, posts }, null, 2)}\n`)
-console.log(posts.map((post) => `${date} ${post.job} · ${post.city}`).join('\n'))
+for (const name of ['today.gif', 'today-1.png', 'today-2.png', 'today-3.png', 'today-4.png']) {
+  rmSync(join(OUT, name), { force: true })
+}
+writeFileSync(join(OUT, 'today.png'), png(width, height, banner(width, height, post.a, post.b)))
+writeFileSync(
+  join(OUT, 'today.json'),
+  `${JSON.stringify({ date, text: post.text, image: 'today.png', tags: ['#KaaamNow'] }, null, 2)}\n`,
+)
+console.log(`${date} ${post.a} / ${post.b}`)

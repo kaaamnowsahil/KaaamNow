@@ -302,7 +302,7 @@ export function Footer() {
                 <li>
                   <a className={styles.socialLink} href={SOCIAL.x} target="_blank" rel="noopener noreferrer">
                     <span className={styles.linkIcon}><XIcon /></span>
-                    @Kaaam_Now
+                    @{SOCIAL.x.split('/').pop()}
                   </a>
                 </li>
               </ul>
