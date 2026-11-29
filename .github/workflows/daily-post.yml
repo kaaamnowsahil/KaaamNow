@@ -25,7 +25,7 @@ jobs:
       - name: Publish when the day changed
         run: |
           set -euo pipefail
-          git add -A public/blog
+          git add public/blog/today.json public/blog/today.gif
           if git diff --cached --quiet; then
             echo "Today's post is already published."
             exit 0

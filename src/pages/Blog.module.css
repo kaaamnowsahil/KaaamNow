@@ -2,34 +2,32 @@
   padding-block: clamp(2.5rem, 5vw, 4rem);
 }
 
-.card {
-  max-width: 640px;
+.post {
+  max-width: 720px;
   margin-inline: auto;
-  padding: 14px;
+  padding: clamp(20px, 3vw, 28px);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-xl);
   background: var(--color-card);
 }
 
-.banner {
+.gif {
   display: block;
-  width: 100%;
+  width: min(100%, 480px);
   height: auto;
   border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+}
+
+.meta {
+  margin-top: 16px;
+  color: var(--color-text);
+  font-weight: 700;
 }
 
 .text {
-  margin-top: 16px;
+  margin-top: 8px;
   color: var(--color-text);
-  font-size: var(--text-lg);
-  font-weight: 650;
-  letter-spacing: -0.02em;
-  line-height: 1.45;
-}
-
-.tags {
-  margin-top: 10px;
-  color: var(--color-primary-soft);
-  font-size: var(--text-sm);
-  font-weight: 650;
+  line-height: 1.6;
+  white-space: pre-wrap;
 }

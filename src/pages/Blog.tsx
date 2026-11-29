@@ -2,9 +2,11 @@ import { useEffect, useState } from 'react'
 import styles from './Blog.module.css'
 
 type TodayPost = {
+  date: string
+  job: string
+  city: string
   text: string
-  image: string
-  tags: string[]
+  gif: string
 }
 
 function todayInIndia() {
@@ -18,10 +20,23 @@ function todayInIndia() {
 
 function asTodayPost(value: unknown): TodayPost | null {
   if (!value || typeof value !== 'object') return null
-  const day = value as Record<string, unknown>
-  if (day.date !== todayInIndia() || typeof day.text !== 'string' || typeof day.image !== 'string') return null
-  const tags = Array.isArray(day.tags) ? day.tags.filter((tag) => typeof tag === 'string') : []
-  return { text: day.text, image: day.image, tags }
+  const post = value as Record<string, unknown>
+  if (post.date !== todayInIndia()) return null
+  if (
+    typeof post.job !== 'string' ||
+    typeof post.city !== 'string' ||
+    typeof post.text !== 'string' ||
+    typeof post.gif !== 'string'
+  ) {
+    return null
+  }
+  return {
+    date: post.date,
+    job: post.job,
+    city: post.city,
+    text: post.text,
+    gif: post.gif,
+  }
 }
 
 export function Blog() {
@@ -40,12 +55,12 @@ export function Blog() {
 
   return (
     <section id="blog" className={`section ${styles.section}`} aria-label="Blog">
-      <div className="container">
-        <article className={styles.card}>
-          <img className={styles.banner} src={`/blog/${post.image}`} alt="" />
-          <p className={styles.text}>{post.text}</p>
-          {post.tags.length > 0 ? <p className={styles.tags}>{post.tags.join(' ')}</p> : null}
-        </article>
+      <div className={`container ${styles.post}`}>
+        <img className={styles.gif} src={`/blog/${post.gif}`} alt="" />
+        <p className={styles.meta}>
+          {post.job} · {post.city}
+        </p>
+        <p className={styles.text}>{post.text}</p>
       </div>
     </section>
   )

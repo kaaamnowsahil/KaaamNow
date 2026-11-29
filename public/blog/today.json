@@ -1,8 +1,7 @@
 {
   "date": "2026-11-29",
-  "text": "One shift. One price. Nothing added after someone accepts.",
-  "image": "today.png",
-  "tags": [
-    "#KaaamNow"
-  ]
+  "job": "Electrician",
+  "city": "Surat",
+  "text": "A repair visit can be posted as one job, with the pay shown up front.",
+  "gif": "today.gif"
 }
