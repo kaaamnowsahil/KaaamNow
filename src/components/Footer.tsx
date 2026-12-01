@@ -263,18 +263,6 @@ export function Footer() {
                   KaaamNow · +91 86187 96332
                 </a>
               </li>
-              <li>
-                <a className={styles.link} href="tel:+918088675325">
-                  <LinkIcon icon={Phone} />
-                  Sumit · +91 80886 75325
-                </a>
-              </li>
-              <li>
-                <a className={styles.link} href="tel:+919523857003">
-                  <LinkIcon icon={Phone} />
-                  Anisha · +91 95238 57003
-                </a>
-              </li>
             </ul></div>
             <div>
               <h3 className={styles.contactLabel}>{footer.social}</h3>
