@@ -3,6 +3,7 @@ import { MotionConfig } from 'framer-motion'
 import { Footer } from './components/Footer'
 import { Navbar } from './components/Navbar'
 import { Hero } from './components/hero/Hero'
+import { PromoBanners } from './components/PromoBanners'
 import { HomeGuide } from './components/seo/HomeGuide'
 import { JsonLd } from './components/seo/JsonLd'
 import { LandingView } from './components/seo/LandingView'
@@ -95,6 +96,7 @@ function AppContent({ path: pathProp }: { path?: string }) {
         <Navbar />
         <main id="main" tabIndex={-1}>
           <Hero />
+          <PromoBanners />
           <HomeGuide />
           <Benefits />
           <HowItWorks />

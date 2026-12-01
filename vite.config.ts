@@ -24,5 +24,6 @@ function previewCleanUrls(): Plugin {
 }
 
 export default defineConfig({
+  envPrefix: 'KAAAMNOW_',
   plugins: [react(), previewCleanUrls()],
 })

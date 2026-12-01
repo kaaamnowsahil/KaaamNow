@@ -37,7 +37,7 @@ class ApiError extends Error {
   }
 }
 
-const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL ?? '').trim().replace(/\/+$/, '')
+const API_BASE_URL = (import.meta.env.KAAAMNOW_API_BASE_URL ?? '').trim().replace(/\/+$/, '')
 const SESSION_TOKEN_KEY = 'kaaamnow.deletion.accessToken'
 
 const STATUS_LABELS: Record<DeletionStatus, string> = {

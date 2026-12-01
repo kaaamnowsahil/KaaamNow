@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { useLocale } from '../i18n/locale'
 import { WORK_CATEGORY_NAMES } from './workCategoryNames'
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'https://kaaamnow-backend.vercel.app'
+const API_BASE = import.meta.env.KAAAMNOW_API_BASE_URL || 'https://kaaamnow-backend.vercel.app'
 
 type WorkCategory = {
   slug: string

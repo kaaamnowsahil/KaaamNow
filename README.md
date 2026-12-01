@@ -39,7 +39,7 @@ npm run preview
 ## Account deletion portal
 
 The public account deletion page is available at `/account-deletion`. It uses the backend API
-for passwordless sign-in and deletion-request status. Set `VITE_API_BASE_URL` to the backend
+for passwordless sign-in and deletion-request status. Set `KAAAMNOW_API_BASE_URL` to the backend
 origin for the deployment (for example, a local development API origin); the site does not
 provide a production URL by default.
 
